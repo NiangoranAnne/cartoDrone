@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+    <a class="logo" href="index.html"><span>CatoDrone</span></a>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,18 +29,118 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
-
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.
       Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
       Le détail complet va dans docs/rapport-cartographie.md.
     -->
+    <!--explication des processus cartographiques-->
+
+    <section class="cartographie">
+      <h1 class="cart">Cartographie</h1>
+      <p>En definition la cartographie est la realisation et l’etude des cartes geographiques, geologique et
+        astronomiques.<br>
+        Le processus d’une realisation d’une cartographie par drone neccessite des étapes à suivre; ces etapes sont les
+        suivantes:
+      </p>
+    </section>
+
+    <section class="carte">
+      <div class="carte-couleur hd">
+        <h3> PLANIFICATION DE LA MISSION</h3>
+        <p>
+          Il consiste à definir la zoone à cartographier, le recouvrement souhaitéet les points de controle du sol pour
+          assurer
+          la précision des données.
+        </p>
+      </div>
+
+      <div class="carte-couleur bd">
+        <h3>TRAITEMENT DES IMAGES</h3>
+        <p>
+          Utiliser un logiciel de photogrametrie
+          pour assembler les images et creer des
+          modeles numeriques.</p>
+      </div>
+
+      <img class="img" src="../images/4etapes.jpg">
+
+      <div class="carte-couleur hg">
+        <h3>COLLECTE DE DONNES</h3>
+        <p>Cette etape neccessite l’usage d’un
+          capteur de haute qualite, pour capturer les images areriennes et obliques.</p>
+      </div>
+
+
+      <div class="carte-couleur bg">
+        <h3>XPLOITATION DES RESULTATS</h3>
+        <p>Analyser les modeles numeriques
+          pourpour obtenir des informations precises
+          sur la topographie,les surfaces de terraiin et
+          d’autres donnees geospaciales neccessaires
+          pour les projets. </p>
+
+      </div>
+
+    </section>
+
+
+
+
+
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <section class="pied-cont">
+      <div class="logoFooter">
+        <a class="logo font" href="index.html"><span>CatoDrone</span></a>
+        <p>Pour une agriculture de precicision</p>
+      </div>
+      <div class="lien">
+        
+          <a href="../index.html">Accueil</a>
+          <a href="cartographie.html" aria-current="page">Cartographie</a>
+          <a href="fosse.html">Fosse pédologique</a>
+          <a href="analyses.html">Analyses du sol</a>
+          <a href="recommandation.html">Recommandation</a>
+          <a href="a-propos.html">À propos</a>
+          <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="contact">
+        <p>Contact</p>
+        <p>0702775859</p>
+        <p>niangoranokannejuliette@gmail.com</p>
+      </div>
+    </section>
+
+    <marquee>
+      <span>CartoDrone·Brief 3·Décembre 2026 ·Niangoran Okpo Anne Juliette </span>
+      <span class="step">◆</span>
+      <span>Notre savoir faire</span>
+      <span class="step">◆</span>
+      <span>Detecter </span>
+      <span class="step">◆</span>
+      <span>Analyser </span>
+      <span class="step">◆</span>
+      <span>Conseiller</span>
+      <span class="step">◆</span>
+      <span> CartoDrone·Brief 3·Décembre 2026 ·Niangoran Okpo Anne Juliette </span>
+      <span class="step">◆</span>
+      <span>Notre savoir faire</span>
+      <span class="step">◆</span>
+      <span>Detecter </span>
+      <span class="step">◆</span>
+      <span>Analyser </span>
+      <span class="step">◆</span>
+      <span>Conseiller</span>
+      <span class="step">◆</span>
+    </marquee>
+    <p><a href="fosse.html"></a> Voir plus </a></p>
+    <p><a href="../index.html">Retour</a></p>
+
   </footer>
 </body>
+
 </html>
