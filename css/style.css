@@ -94,15 +94,6 @@ ul a {
 
 }
 
-
-
-
-
-
-
-
-
-
 /* ===== CONTENU ===== */
 
 
@@ -395,6 +386,7 @@ background-color: white;
 
 .pro{
   color:white;
+  font-size:30px;
   display:flex;
   justify-content:center;
   align-items:center;
@@ -408,8 +400,10 @@ background-color: white;
 }
  
 .pro p{
+  font-size:20px;
+  margin-top:80px;
   position:absolute;
-  margin-top:50px;
+  margin-top:100px;
 }
 .contexte{
   padding-left:30px;
@@ -425,6 +419,89 @@ background-color: white;
 }
   
 /*style la page contact*/
+
+.projet{
+  color:white;
+  font-size:30px;
+  padding-left:30%;
+  margin-top:50px;
+  width:1600px;
+  height:350px;
+  display:flex;
+  align-items:center;
+  background:linear-gradient( rgba(35, 198, 51, 0.688), rgba(20, 83, 45, 0.85)),url(../images/Musell2.jpeg);
+  background-size:cover;
+}
+  .projet h1{
+    margin-bottom:80px;
+  }
+
+.projet p{
+  position:absolute;
+  padding-top:50px;  
+}
+
+
+.contacts{
+  display:flex;
+  flex-direction:column;
+  width:500px;
+  border:2px solid black;
+  border-radius:30px 30px 30px 30px;
+  margin:50px 100px 100px;
+  background-color:rgb(65, 129, 75);
+  
+}
+
+.coordonnées{
+border-bottom:1px solid rgba(255,255,12);
+padding:1rem;
+gap:1rem;
+padding-left:50px;
+display:flex;
+flex-direction:row;
+}
+
+.coordonnées img{
+  border:2px solid;
+}
+
+.formulaire{
+  display:flex;
+  flex-direction:row;
+
+}
+
+form {
+  display:flex;
+  flex-direction:column;
+   width:500px;
+  border:2px solid black;
+  border-radius:30px 30px 30px 30px;
+  margin:50px 100px 100px;
+ 
+}
+
+
+form h3{
+  padding-left:50px;
+  padding-top:20px;
+
+}
+
+.formulaires{
+gap:20px;
+margin-left:20px;
+margin-top:40px;
+}
+
+
+
+
+
+
+
+
 
 
 
@@ -526,11 +603,14 @@ margin-bottom:100px ;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  
 
 }
 
 .lien a {
   color: black;
+  text-decoration:none;
+
 }
 
 .font {
@@ -586,8 +666,45 @@ footer p a {
   color: black;
   border: solid;
   margin-left: 1400px;
+}
+
+.voirretour{
+  display:flex;
+  justify-content:space-between;
+  
+}
+
+.voirretour #voir{
+  text-decoration:none;
+  color:white;
+  font-size:20px;
+  margin:15px 15px;
 
 }
+.voirretour #voir:hover{
+  color: white;
+  background-color:#fb923c;
+  font-size: 20px;
+  border-radius: 14px;
+  padding: 5px 3px;
+
+}
+
+.voirretour #retour{
+  text-decoration:none;
+  color:white;
+  font-size:20px;
+  margin:15px 15px;
+}
+
+.voirretour #retour:hover{
+  color: white;
+  background-color:#fb923c;
+  font-size: 20px;
+  border-radius: 14px;
+  padding: 5px 3px;
+}
+
 
 
 

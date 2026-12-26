@@ -40,23 +40,62 @@
     -->
     <!--Le contenu de ma page contact avec le formulaire de recherche-->
 
-    <section>
+    <section class="projet">
       <h1>Parlez-nous de votre projet</h1>
       <p>Une question ? , un avis ?, nous sommes à votre ecoute 24h/24.</p>
     </section>
-    <section>
-      <div>
-        <h1>Nos coordonnées</h1>
-        <p>Téléphone<br> <a href="tel:0702775859">0702775859</a></p>
-        <p>E-mail<br> <a href="mailto:niangoranokpoannejuliette@gmail.com">niangoranokpoannnejuliette@gmail.com</a></p>
-        <p>Horaires<br>Lundi-samedi 08h-18h</p>
+    <section class="formulaire">
+
+      <div class="contacts">
+        <div class="coordonnées">
+          <h3>Nos coordonnées</h3>
+        </div>
+        <div class="coordonnées">
+          <img src="../images/icone1.jpg" width="50px" heigth="50px">
+          <p>Téléphone</p>
+        </div>
+
+        <div class="coordonnées">
+          <img src="../images/icone2.jpg" width="50px" heigth="50px">
+          <p>E-mail</p>
+        </div>
+        <div class="coordonnées">
+          <img src="../images/icone3.jpg" width="50px" heigth="50px">
+          <p>Whatsap</p>
+        </div>
+        <div class="coordonnées">
+          <p>Horaires<br>Lundi-samedi 08h-18h</p>
+        </div>
+
       </div>
-      <div>
+
+
+      <form  method="post"  action="">
         <h3>Laissez-nous un message</h3>
-        <p>Nom complet* </p>
-        <p>Télephone*  E-mail*</p>
-        <p>Votre message*</p>
-   </main>
+
+        <div class="formulaires">
+          <label for="name">Nom complet*</label>
+          <input type="texte" />
+        </div>
+        <div class="formulaires">
+          <label for="telephone">Télephone*</label>
+          <input type="number" />
+        </div>
+        <div class="formulaires">
+          <label for="email"> E-mail*</label>
+          <input type="email" />
+        </div>
+        <div class="formulaires">
+          <label for="">Votre message*</tabel>
+            <input type="message" />
+            <input type="submit" value="envoyez">
+
+        </div>
+      </form>
+
+
+    </section>
+  </main>
   <footer class="pied">
     <section class="pied-cont">
       <div class="logoFooter">
@@ -64,6 +103,7 @@
         <p>Pour une agriculture de precicision</p>
       </div>
       <div class="lien">
+        <h5>Navigation</h5>
         <a href="../index.html">Accueil</a>
         <a href="cartographie.html" aria-current="page">Cartographie</a>
         <a href="fosse.html">Fosse pédologique</a>
@@ -108,11 +148,11 @@
 
     </marquee>
 
-
-
-    <p><a href="contact.html">Voir plus</a></p>
-    <p><a href="analyses.html"> Retour </a></p>
-
+ <div class="voirretour">
+        <a id="retour" href="a-propos.html">Retour</a>
+        
+        
+      </div>
   </footer>
 </body>
 
