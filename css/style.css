@@ -77,22 +77,14 @@ ul a {
 }
 
 .accueil {
-  background-image: url(../images/inspection-cartographie-drone-territoires-terrain.png);
+  background:linear-gradient( rgba(0, 0, 0, 0.549)),url(../images/inspection-cartographie-drone-territoires-terrain.png);
   width: 1600px;
   height: 450px;
   background-attachment: fixed;
-  
-
-
-
 }
 
-.plan {
-  background-color: rgba(0, 0, 0, 0.549);
-  width: 1600px;
-  height: 450px;
 
-}
+
 
 /* ===== CONTENU ===== */
 
@@ -109,8 +101,7 @@ ul a {
   font-size: 20px;
   color: white;
   opacity: 85%;
-  /*position:relative;
-  left:50px;*/
+  
 
 
 }
@@ -350,35 +341,44 @@ color:rgba(32, 115, 35, 1);
 /*style de la pade des recommendation*/
 
 .reco{
- 
-  background-image: url(../images/cult.webp);
+  font-size:30px;
+  color:white;
+  width:1500PX;
+  height:400px;
+  margin-top:30px;
+  padding-left:400px;
+  padding-top:100px;
+  background:linear-gradient( rgba(0, 0, 0, 0.549)),url(../images/maitresol2.jpg);
   background-size:cover;
-  display:flex;
-  align-items: center;
-  justify-content: space-between;
-  
-
 }
 
-
-
-
-.redc{
-margin-left:100px;
-margin-top:500px;
-height: 50px;
-margin-bottom:500px;
-background-color: white;
-
-
+.recherche{
+  padding-left:50px;
+  padding-top:50px;
+  width:1500px;
+  height:300px;
 }
-.pcd{
+
+.recherche h4{
+  border:2px solid green;
+   padding-top:10px;
+   padding-left:30px;
+  width:300px;
+  height:40px;
+}
+.recherche p{
+  margin-top:100px;
+  width:250px;
+  height:40px;
+  padding-left:50px;
+  padding-top:10px;
+   border-radius:20px 20px 20px 20px;
+   background-color:rgb(165, 219, 165);
   
-  margin-right:50%;
-  margin-top: 40%;
-  background-color: white;
   
 }
+
+   
 
 /*style de la page a prpos*/
 
@@ -393,7 +393,6 @@ background-color: white;
    width:1500px;
   height:394px;
   background-attachment:fixed;
-  background-image:url(../images/imagear.jpg);
   background-size:cover;
   background: linear-gradient( rgba(35, 198, 51, 0.688), rgba(20, 83, 45, 0.85)),url(../images/imagear.jpg);
 
@@ -466,6 +465,10 @@ flex-direction:row;
   border:2px solid;
 }
 
+
+
+
+/* ===== FORMULAIRES ===== */
 .formulaire{
   display:flex;
   flex-direction:row;
@@ -496,94 +499,6 @@ margin-top:40px;
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-
-
-
-
-
-
-/*
-.etapesanalyse{
-  margin-right:20px;
-  margin-bottom:150px;
-  padding-left: 20px;
-  padding-top: 30px;
-   width:600px;
-  height:650px;
-}
-
-  #etapana{
-color:rgba(32, 115, 35, 1);
-margin-bottom:100px ;
-}
-
-#definiana{
-  
-  word-spacing: 10px;
-}
-
-
-
-
-
-
-  
-  
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ===== FORMULAIRES ===== */
 
 
 /* ===== PIED DE PAGE ===== */
@@ -744,14 +659,6 @@ marquee span {
   display: inline-block;
 
 }
-
-
-
-
-
-
-
-
 
 
 /* ===== RESPONSIVE ===== */

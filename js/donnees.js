@@ -17,16 +17,16 @@
 // = 10 000 m² × profondeur (m) × densité apparente (t/m³).
 // Détaillez votre calcul dans docs/rapport-fosse.md.
 const analyseSol = {
-  parcelle: null,          // texte : nom ou lieu de la parcelle
-  surfaceHa: null,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
-  profondeurCm: null,      // nombre : épaisseur de sol analysée, en centimètres (cm)
-  densiteApparente: null,  // nombre : densité apparente du sol, en t/m³
-  ph: null,                // nombre : pH eau
-  azote: null,             // nombre : azote disponible, en kg N/ha
-  phosphore: null,         // nombre : phosphore assimilable, en kg P2O5/ha
-  potassium: null,         // nombre : potassium échangeable, en kg K2O/ha
-  matiereOrganique: null,  // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: null            // texte : une des textures de la liste ci-dessous
+  parcelle: Yamoussoukro,          // texte : nom ou lieu de la parcelle
+  surfaceHa:2.5,         // nombre : surface mesurée par drone / GPS, en hectares (ha)
+  profondeurCm: 30,      // nombre : épaisseur de sol analysée, en centimètres (cm)
+  densiteApparente:1.35,  // nombre : densité apparente du sol, en t/m³
+  ph: 6.2,                // nombre : pH eau
+  azote:45,             // nombre : azote disponible, en kg N/ha
+  phosphore:28,         // nombre : phosphore assimilable, en kg P2O5/ha
+  potassium:120,         // nombre : potassium échangeable, en kg K2O/ha
+  matiereOrganique: 2.8,  // nombre : matière organique, en % (environ carbone organique × 1,72)
+  texture:Limoneux,            // texte : une des textures de la liste ci-dessous
 };
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans
@@ -52,8 +52,75 @@ const besoinsCultures = [
     textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
-  }
+  },
 
-  // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
-  // N'oubliez pas la virgule entre deux objets du tableau.
+  {
+    id:"riz",
+    nom:"Riz",
+    nomScientifique:"Oriza sativa",
+    rendementVise:4,
+    phMin:5.0,                     
+    phMax: 7.0,                      
+    azote:80,                      
+    phosphore:30,                   
+    potassium:50,                    
+    matiereOrganiqueMin: 2,         
+    textures:["sablo-limoneuse", "limoneuse", "limono-argileuse"], 
+    aVerifier:true,              
+    source:"À complèter(fiche technique,cours AG4...)", 
+
+  },
+
+  {
+    id:"tomate",
+    nom:"Tomate",
+    nomScientifique:"Solanum lycopersicum",
+    rendementVise:30,
+    phMin:6.0,
+    phMax:7.0,
+    azote:120,
+    phosphore:60,
+    potassium:150,
+    matiereOrganiqueMin:3,
+    textures:["sablo-limoneuse", "limoneuse", "limono-argileuse"], 
+    averifier:true,
+    source:"À complèter(fiche technique,cours AG4...)",
+
+  },
+
+  {
+    id:"banane",
+    nom:"Banane",
+    nomScientifique:"Musa spp.",
+    rendementVise:30,
+    phMin:5.5,
+    phMax:7.0,
+    azote:150,
+    phosphore:40,
+    potassium:300,
+    matiereOrganiqueMin:3,
+    textures:["sablo-limoneuse", "limoneuse", "limono-argileuse"], 
+    averifier:true,
+    source:"À complèter(fiche technique,cours AG4...)",
+
+  },
+
+  {
+    id:"igname",
+    nom:"Igname",
+    nomScientifique:"Dioscorea spp.",
+    rendementVise:15,
+    phMin:5.5,
+    phMax:7.0,
+    azote:80,
+    phosphore:30,
+    potassium:100,
+    matiereOrganiqueMin:2.5,
+    textures:["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    averifier:true,
+    source:"À complèter(fiche technique,cours AG4...)",
+
+
+  }
 ];
+
